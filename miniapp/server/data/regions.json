@@ -1,0 +1,142 @@
+{
+  "_comment": "Региональные данные. Обновляется организаторами региона.",
+  "regions": [
+    {
+      "slug": "chelyabinsk",
+      "name": "Челябинск",
+      "active": true,
+      "community": {
+        "vk": "https://vk.ru/vipassanache",
+        "telegram": "https://t.me/+PCxcL-CQ0Tw1MjEy"
+      },
+      "courses": {
+        "dates": null,
+        "note": "Отдельное сообщество «Випассана Челябинск».",
+        "registration_url": "https://www.dhamma.org/ru/schedules"
+      },
+      "organizer_contact": {
+        "email": "reg.ru.dhamma.org@gmail.com"
+      },
+      "approval_status": "needs_approval"
+    },
+    {
+      "slug": "ekaterinburg",
+      "name": "Екатеринбург",
+      "active": true,
+      "community": {
+        "vk": "https://vk.com/vipassana_na_urale",
+        "telegram": null,
+        "followers": 10300
+      },
+      "courses": {
+        "dates": "30 января — 10 февраля 2027 (10 дней, новые и старые студенты)",
+        "note": "Курсы проводятся с 2011 года. Традиционно весной и осенью.",
+        "registration_url": "https://yekaterinburg.ru.dhamma.org/ru/",
+        "registration_note": "Регистрация на 10-дневный курс с 30 января открывается 30 ноября 2026. На следующий 10-дневный — с 12 декабря 2026.",
+        "schedule": [
+          {
+            "date": "22 ноября 2026",
+            "type": "1 день",
+            "for": "старые студенты"
+          },
+          {
+            "date": "5 декабря 2026",
+            "type": "детский и подростковый",
+            "for": "8–18 лет"
+          },
+          {
+            "date": "13 декабря 2026",
+            "type": "1 день",
+            "for": "старые студенты"
+          },
+          {
+            "date": "26–30 января 2027",
+            "type": "3 дня",
+            "for": "старые студенты"
+          },
+          {
+            "date": "30 января — 10 февраля 2027",
+            "type": "10 дней",
+            "for": "новые и старые"
+          },
+          {
+            "date": "11–22 февраля 2027",
+            "type": "10 дней",
+            "for": "новые и старые"
+          },
+          {
+            "date": "23 февраля — 6 марта 2027",
+            "type": "10 дней",
+            "for": "новые и старые"
+          }
+        ]
+      },
+      "old_students": {
+        "group_meditation": {
+          "weekday": "четверг",
+          "time": "19:00–20:05",
+          "address": "ул. Советская 62Б, кв. 1 (ЖК «Цветной бульвар»)",
+          "contact": "Таня",
+          "note": "Только для полностью прошедших 10-дневный курс"
+        },
+        "one_day_courses": true,
+        "children_anapana": true
+      },
+      "organizer_contact": {
+        "email": "reg.ru.dhamma.org@gmail.com",
+        "note": "Общая почта по регистрации. Личный контакт организатора Екатеринбурга — уточняется."
+      },
+      "approval_status": "needs_approval",
+      "venue": {
+        "name": "Загородная площадка, лесной лагерь",
+        "location": "Свердловская область, окрестности Асбеста",
+        "distance": "около 100 км от Екатеринбурга",
+        "note": "Постоянного центра в Екатеринбурге нет — площадка арендуется для каждого курса. Точное место и проезд сообщаются после зачисления."
+      },
+      "contacts": {
+        "course_phone": "+7 982 718-48-39",
+        "course_phone_note": "Доступен только во время проведения курсов",
+        "organizer_1": "Сурен — +7 912 620-00-07",
+        "organizer_2": "Алина — +7 922 03-000-84",
+        "email": "reg.ru.dhamma.org@gmail.com",
+        "email_note": "Регистрация: писать на почту, а не звонить",
+        "note": "Контакты подтвердить у организаторов перед публикацией"
+      },
+      "traditions": {
+        "lineage": "Традиция С. Н. Гоенки, Саяджи У Ба Кхина",
+        "since": "2011",
+        "languages": "русский (на части курсов — английский)"
+      }
+    },
+    {
+      "slug": "other",
+      "name": "Другой город / другой регион",
+      "active": true,
+      "courses": {
+        "note": "В России есть постоянный центр Дхамма Дуллабха (курсы круглый год) и выездные курсы в Ленинградской области.",
+        "registration_url": "https://www.dhamma.org/ru/schedules"
+      },
+      "world": "https://www.dhamma.org",
+      "approval_status": "official"
+    },
+    {
+      "slug": "tyumen",
+      "name": "Тюмень",
+      "active": true,
+      "community": {
+        "vk": "https://vk.com/vipassana_na_urale",
+        "telegram": null
+      },
+      "courses": {
+        "dates": null,
+        "note": "Медитация Випассана в Тюмени — анонсы в группе «Випассана на Урале».",
+        "registration_url": "https://www.dhamma.org/ru/schedules"
+      },
+      "organizer_contact": {
+        "email": "reg.ru.dhamma.org@gmail.com"
+      },
+      "approval_status": "needs_approval"
+    }
+  ],
+  "_updated": "2026-11-24"
+}

@@ -1,0 +1,84 @@
+{
+  "_comment": "Региональные данные. Обновляется организаторами региона.",
+  "regions": [
+    {
+      "slug": "chelyabinsk",
+      "name": "Челябинск",
+      "active": true,
+      "community": {
+        "vk": "https://vk.ru/vipassanache",
+        "telegram": "https://t.me/+PCxcL-CQ0Tw1MjEy"
+      },
+      "courses": {
+        "dates": null,
+        "note": "Отдельное сообщество «Випассана Челябинск».",
+        "registration_url": "https://www.dhamma.org/ru/schedules"
+      },
+      "organizer_contact": {
+        "email": "reg.ru.dhamma.org@gmail.com"
+      },
+      "approval_status": "needs_approval"
+    },
+    {
+      "slug": "ekaterinburg",
+      "name": "Екатеринбург",
+      "active": true,
+      "community": {
+        "vk": "https://vk.com/vipassana_na_urale",
+        "telegram": null,
+        "followers": 10300
+      },
+      "courses": {
+        "dates": null,
+        "note": "Точные даты следующего курса уточняются у организаторов. Расписание публикуется на ru.dhamma.org и в группе ВК.",
+        "registration_url": "https://www.dhamma.org/ru/schedules",
+        "registration_note": "Регистрация открывается примерно за 2 месяца до начала курса."
+      },
+      "old_students": {
+        "group_meditation": {
+          "weekday": "четверг",
+          "time": "19:00–20:05",
+          "address": "ул. Советская 62Б, кв. 1 (ЖК «Цветной бульвар»)",
+          "contact": "Таня",
+          "note": "Только для полностью прошедших 10-дневный курс"
+        },
+        "one_day_courses": true,
+        "children_anapana": true
+      },
+      "organizer_contact": {
+        "email": "reg.ru.dhamma.org@gmail.com",
+        "note": "Общая почта по регистрации. Личный контакт организатора Екатеринбурга — уточняется."
+      },
+      "approval_status": "needs_approval"
+    },
+    {
+      "slug": "other",
+      "name": "Другой город / другой регион",
+      "active": true,
+      "courses": {
+        "note": "В России есть постоянный центр Дхамма Дуллабха (курсы круглый год) и выездные курсы в Ленинградской области.",
+        "registration_url": "https://www.dhamma.org/ru/schedules"
+      },
+      "world": "https://www.dhamma.org",
+      "approval_status": "official"
+    },
+    {
+      "slug": "tyumen",
+      "name": "Тюмень",
+      "active": true,
+      "community": {
+        "vk": "https://vk.com/vipassana_na_urale",
+        "telegram": null
+      },
+      "courses": {
+        "dates": null,
+        "note": "Медитация Випассана в Тюмени — анонсы в группе «Випассана на Урале».",
+        "registration_url": "https://www.dhamma.org/ru/schedules"
+      },
+      "organizer_contact": {
+        "email": "reg.ru.dhamma.org@gmail.com"
+      },
+      "approval_status": "needs_approval"
+    }
+  ]
+}
